@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f0f2f5;
+  }
+  h2 { color: #333; }
+  form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 400px;
+    margin-bottom: 30px;
+  }
+  label { display: block; margin: 10px 0 5px; }
+  input { padding: 8px; width: 100%; box-sizing: border-box; }
+  button {
+    padding: 10px 15px;
+    margin-top: 15px;
+    background: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  button:hover { background: #0056b3; }
+  #clientes { margin-top: 20px; max-width: 800px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+  th { background: #007BFF; color: white; }
+  td.temp-blue { color: blue; font-weight: bold; }
+  td.temp-green { color: green; font-weight: bold; }
+  td.temp-red { color: red; font-weight: bold; }
+  td button.remover {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  td button.remover:hover { background: #c82333; }
